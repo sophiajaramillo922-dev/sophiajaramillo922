@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Viaje a Nueva York — Qué hacer y descubrir</title>
+  <meta name="description" content="Guía completa sobre un viaje a Nueva York: actividades, lugares, gastronomía, consejos y experiencias inolvidables." />
+  <style>
+    :root{
+      --bg:#f9f6ff;
+      --accent:#b084f7;
+      --accent-dark:#8c5fd1;
+      --text:#2b2333;
+      --muted:#655d6c;
+      --radius:16px;
+      --shadow:0 8px 20px rgba(130,80,200,0.1);
+      font-family:'Poppins',sans-serif;
+    }
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#efe7fc);color:var(--text);}
+    header{background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:white;text-align:center;padding:3rem 1rem;border-bottom-left-radius:var(--radius);border-bottom-right-radius:var(--radius);box-shadow:var(--shadow)}
+    header h1{margin:0;font-size:2.5rem;letter-spacing:1px}
+    header p{margin:0.8rem 0 0;font-size:1.1rem;}
+    main{max-width:1100px;margin:2rem auto;padding:1rem}
+    section{margin-bottom:2.5rem;background:white;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.8rem}
+    h2{color:var(--accent-dark);font-size:1.5rem;margin-bottom:0.8rem}
+    p{line-height:1.6}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin-top:1rem}
+    .gallery img{width:100%;border-radius:var(--radius);height:180px;object-fit:cover;box-shadow:var(--shadow)}
+    ul{padding-left:1.2rem;line-height:1.7}
+    footer{text-align:center;color:var(--muted);font-size:0.9rem;padding:2rem 0;margin-top:2rem;border-top:1px solid #d7c6f9}
+    .btn{background:var(--accent-dark);color:white;padding:12px 18px;border-radius:10px;border:none;cursor:pointer;font-weight:600;transition:0.3s}
+    .btn:hover{background:var(--accent);transform:scale(1.05)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Viaje a Nueva York 🗽</h1>
+    <p>La ciudad que nunca duerme te espera con luces, sabores y aventuras inolvidables</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>✨ Qué hacer en Nueva York</h2>
+      <p>Nueva York está llena de actividades para todos los gustos. Puedes disfrutar de museos, parques, espectáculos y gastronomía de todo el mundo. Aquí algunas experiencias imprescindibles:</p>
+      <ul>
+        <li>Visitar el <strong>Central Park</strong> para caminar, hacer picnic o pasear en bicicleta.</li>
+        <li>Subir al mirador del <strong>Empire State Building</strong> y disfrutar la vista panorámica.</li>
+        <li>Explorar el arte moderno en el <strong>Museum of Modern Art (MoMA)</strong>.</li>
+        <li>Pasear por el <strong>Puente de Brooklyn</strong> al atardecer.</li>
+        <li>Asistir a un <strong>musical en Broadway</strong>.</li>
+      </ul>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=60" alt="Times Square" />
+        <img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=800&q=60" alt="Central Park" />
+        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=60" alt="Puente de Brooklyn" />
+      </div>
+    </section>
+
+    <section>
+      <h2>🍕 Sabores de la Gran Manzana</h2>
+      <p>La cocina neoyorquina es una mezcla de culturas. No dejes de probar:</p>
+      <ul>
+        <li>Una auténtica <strong>pizza estilo Nueva York</strong> en Joe’s Pizza o Prince Street Pizza.</li>
+        <li>Los famosos <strong>bagels</strong> con queso crema para el desayuno.</li>
+        <li>Un hot dog en los carritos callejeros de Central Park.</li>
+        <li>Un brunch con <strong>pancakes y café americano</strong> en un diner clásico.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🏨 Dónde hospedarse</h2>
+      <p>Depende del tipo de experiencia que busques:</p>
+      <ul>
+        <li><strong>Midtown Manhattan:</strong> perfecto para estar cerca de los principales atractivos.</li>
+        <li><strong>SoHo:</strong> ideal para amantes del arte, la moda y los cafés con encanto.</li>
+        <li><strong>Brooklyn:</strong> más tranquilo y con una gran vida local y vistas al skyline.</li>
+      </ul>
+      <button class="btn" onclick="alert('Puedes buscar hospedaje en páginas como Booking, Expedia o Airbnb.')">Buscar hospedaje</button>
+    </section>
+
+    <section>
+      <h2>🗺️ Consejos de viaje</h2>
+      <ul>
+        <li>Compra la <strong>MetroCard</strong> para moverte fácilmente en metro y autobús.</li>
+        <li>Evita las horas pico en el metro si es posible.</li>
+        <li>Lleva calzado cómodo, caminarás mucho.</li>
+        <li>Visita los miradores al atardecer para las mejores fotos.</li>
+        <li>Reserva entradas con anticipación para museos y espectáculos.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>📸 Recuerdos inolvidables</h2>
+      <p>Disfruta cada momento: desde las luces de Times Square hasta el silencio de la Biblioteca Pública. Nueva York es una ciudad que cambia a cada paso y siempre deja ganas de volver.</p>
+    </section>
+
+    <section>
+      <h2>🧭 Itinerario de 3 días</h2>
+      <p>Si es tu primera vez en Nueva York, este itinerario te ayudará a aprovechar al máximo tu visita:</p>
+      <ul>
+        <li><strong>Día 1:</strong> Central Park, Museo de Historia Natural, Times Square y Broadway.</li>
+        <li><strong>Día 2:</strong> Estatua de la Libertad, Wall Street, Puente de Brooklyn y DUMBO.</li>
+        <li><strong>Día 3:</strong> Empire State, Quinta Avenida, MoMA y atardecer en Top of the Rock.</li>
+      </ul>
+      <p>✨ Consejo: Lleva una cámara o usa tu celular para capturar los momentos mágicos. ¡Cada esquina tiene una historia!</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Viaje a Nueva York · Diseñado con 💜 en tonos lilas para inspirarte a viajar
+  </footer>
+</body>
+</html>
